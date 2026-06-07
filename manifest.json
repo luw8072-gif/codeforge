@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "CodeForge — AI Code Tools",
+  "version": "1.0.0",
+  "description": "AI-powered developer tools: JSON formatter, Base64, JWT decoder, UUID generator. Pro ($5 USDC): Diff viewer + Regex playground.",
+  "permissions": ["clipboardWrite"],
+  "action": {"default_popup": "popup.html", "default_icon": {"16": "i16.png", "48": "i48.png", "128": "i128.png"}},
+  "icons": {"16": "i16.png", "48": "i48.png", "128": "i128.png"}
+}
